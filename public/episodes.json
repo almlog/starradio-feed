@@ -1,5 +1,56 @@
 [
   {
+    "id": "20261130_daily",
+    "title": "スタラジ 2026年11月30日 配信分",
+    "date": "2026-11-30",
+    "broadcastMode": "daily",
+    "durationSec": 917.9520000000008,
+    "durationFormatted": "15:17",
+    "cast": [
+      "みのりん",
+      "レイジ",
+      "そらちゃん"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "政府の国内通信監視強化",
+        "startSec": 47.208000000000006
+      },
+      {
+        "name": "スペイン総選挙 右派が過半数へ",
+        "startSec": 196.87199999999996
+      },
+      {
+        "name": "Appleとチリの攻防",
+        "startSec": 335.32800000000003
+      },
+      {
+        "name": "Starlink×イラン 軍事利用の衝撃",
+        "startSec": 466.1280000000002
+      },
+      {
+        "name": "国内エンタメ：CUTIEとNHK大河",
+        "startSec": 610.4160000000004
+      },
+      {
+        "name": "College Radio：アルゴリズムに逆らう声",
+        "startSec": 753.6480000000007
+      },
+      {
+        "name": "クロージング",
+        "startSec": 876.2640000000007
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261130_daily.mp3",
+    "scriptFile": "20261130_daily.md",
+    "publishedAt": "2026-11-29T20:59:22.738Z"
+  },
+  {
     "id": "20261128_weekly",
     "title": "スタラジ 土曜増刊号 2026年11月28日",
     "date": "2026-11-28",
