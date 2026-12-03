@@ -1,5 +1,60 @@
 [
   {
+    "id": "20261204_daily",
+    "title": "スタラジ 2026年12月4日 配信分",
+    "date": "2026-12-04",
+    "broadcastMode": "daily",
+    "durationSec": 782.952000000001,
+    "durationFormatted": "13:02",
+    "cast": [
+      "ヨースケ",
+      "そらちゃん",
+      "みのりん"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "番組の裏側 第2回: 審判AIを入れたら\"面白み\"が減った話",
+        "startSec": 36.096000000000004
+      },
+      {
+        "name": "NVIDIAフアンCEO、米議会で痛烈に叩かれる",
+        "startSec": 196.32000000000002
+      },
+      {
+        "name": "ローカルLLMを学習なしで\"魔改造\"",
+        "startSec": 308.44800000000015
+      },
+      {
+        "name": "AWS re:Invent: Ops AgentとMCPをALB+WAFで守る",
+        "startSec": 383.7120000000003
+      },
+      {
+        "name": "量子脅威と暗号の岐路",
+        "startSec": 485.95200000000045
+      },
+      {
+        "name": "Uber Eatsと公取委、同性カップルの海外婚姻認定",
+        "startSec": 585.5520000000006
+      },
+      {
+        "name": "エンタメ: 年間チャート、ハリポタ、YouTubeがアカデミー賞を奪う",
+        "startSec": 677.5440000000008
+      },
+      {
+        "name": "クロージング",
+        "startSec": 745.7280000000009
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261204_daily.mp3",
+    "scriptFile": "20261204_daily.md",
+    "publishedAt": "2026-12-03T20:55:49.838Z"
+  },
+  {
     "id": "20261203_daily",
     "title": "スタラジ 2026年12月3日 配信分",
     "date": "2026-12-03",
