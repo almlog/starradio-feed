@@ -11,6 +11,13 @@
   <itunes:category text="Technology"/>
   <atom:link href="https://almlog.github.io/starradio-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>スタラジ 2026年12月7日 配信分</title>
+      <enclosure url="https://almlog.github.io/starradio-feed/audio/20261207_daily.mp3" type="audio/mpeg"/>
+      <guid>20261207_daily</guid>
+      <pubDate>Sun, 06 Dec 2026 20:53:42 GMT</pubDate>
+      <itunes:duration>535</itunes:duration>
+    </item>
+    <item>
       <title>スタラジ 土曜増刊号 2026年12月5日（第49週）</title>
       <enclosure url="https://almlog.github.io/starradio-feed/audio/20261205_weekly.mp3" type="audio/mpeg"/>
       <guid>20261205_weekly</guid>

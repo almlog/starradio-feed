@@ -1,5 +1,56 @@
 [
   {
+    "id": "20261207_daily",
+    "title": "スタラジ 2026年12月7日 配信分",
+    "date": "2026-12-07",
+    "broadcastMode": "daily",
+    "durationSec": 535.2000000000005,
+    "durationFormatted": "8:55",
+    "cast": [
+      "みのりん",
+      "りっくん",
+      "ホムラ"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "イスラエル政権変動の大詰め",
+        "startSec": 36.648
+      },
+      {
+        "name": "AppleのAIエージェント構想とGenie 4の衝撃",
+        "startSec": 110.97600000000006
+      },
+      {
+        "name": "AI OCRの実務活用とIPv6実践",
+        "startSec": 202.96800000000002
+      },
+      {
+        "name": "ローカルLLM要約の「最初と最後は残す」技術",
+        "startSec": 288.144
+      },
+      {
+        "name": "Transnetサイバー攻撃と「人間証明」の実用化",
+        "startSec": 374.52000000000027
+      },
+      {
+        "name": "エンタメまとめ",
+        "startSec": 451.9200000000004
+      },
+      {
+        "name": "クロージング",
+        "startSec": 518.6400000000004
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261207_daily.mp3",
+    "scriptFile": "20261207_daily.md",
+    "publishedAt": "2026-12-06T20:53:42.914Z"
+  },
+  {
     "id": "20261205_weekly",
     "title": "スタラジ 土曜増刊号 2026年12月5日（第49週）",
     "date": "2026-12-05",
