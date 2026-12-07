@@ -1,5 +1,56 @@
 [
   {
+    "id": "20261208_daily",
+    "title": "スタラジ 2026年12月8日 配信分",
+    "date": "2026-12-08",
+    "broadcastMode": "daily",
+    "durationSec": 705.8880000000008,
+    "durationFormatted": "11:45",
+    "cast": [
+      "もえちゃん",
+      "みのりん",
+      "りっくん"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "Tesla・SpaceX統合交渉が決裂",
+        "startSec": 43.68
+      },
+      {
+        "name": "データセンター設備投資に急ブレーキ",
+        "startSec": 159.95999999999998
+      },
+      {
+        "name": "万博バス破産 ＆ 出産単価50万円台",
+        "startSec": 256.9919999999999
+      },
+      {
+        "name": "AI活用 HOWTO：スロークエリ × YouTube Shorts音声",
+        "startSec": 373.1040000000001
+      },
+      {
+        "name": "富士通「ホライゾン」事件、補償総額数千億円",
+        "startSec": 489.02400000000034
+      },
+      {
+        "name": "エンタメまとめ：ゴールデングローブ ＆ back number ＆ 大黒摩季",
+        "startSec": 604.9680000000005
+      },
+      {
+        "name": "クロージング",
+        "startSec": 674.4000000000005
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261208_daily.mp3",
+    "scriptFile": "20261208_daily.md",
+    "publishedAt": "2026-12-07T20:55:27.084Z"
+  },
+  {
     "id": "20261207_daily",
     "title": "スタラジ 2026年12月7日 配信分",
     "date": "2026-12-07",
