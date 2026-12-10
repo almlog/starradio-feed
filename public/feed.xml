@@ -11,6 +11,13 @@
   <itunes:category text="Technology"/>
   <atom:link href="https://almlog.github.io/starradio-feed/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
+      <title>スタラジ 2026年12月11日 配信分</title>
+      <enclosure url="https://almlog.github.io/starradio-feed/audio/20261211_daily.mp3" type="audio/mpeg"/>
+      <guid>20261211_daily</guid>
+      <pubDate>Thu, 10 Dec 2026 20:55:56 GMT</pubDate>
+      <itunes:duration>677</itunes:duration>
+    </item>
+    <item>
       <title>スタラジ 2026年12月10日 配信分</title>
       <enclosure url="https://almlog.github.io/starradio-feed/audio/20261210_daily.mp3" type="audio/mpeg"/>
       <guid>20261210_daily</guid>
@@ -492,13 +499,6 @@
       <guid>20260913_weekly</guid>
       <pubDate>Sat, 12 Sep 2026 17:17:36 GMT</pubDate>
       <itunes:duration>885</itunes:duration>
-    </item>
-    <item>
-      <title>スタラジ 2026年9月11日 配信分</title>
-      <enclosure url="https://almlog.github.io/starradio-feed/audio/20260911_daily.mp3" type="audio/mpeg"/>
-      <guid>20260911_daily</guid>
-      <pubDate>Thu, 10 Sep 2026 20:51:44 GMT</pubDate>
-      <itunes:duration>820</itunes:duration>
     </item>
 </channel>
 </rss>

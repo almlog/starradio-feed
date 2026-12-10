@@ -1,5 +1,56 @@
 [
   {
+    "id": "20261211_daily",
+    "title": "スタラジ 2026年12月11日 配信分",
+    "date": "2026-12-11",
+    "broadcastMode": "daily",
+    "durationSec": 677.8080000000007,
+    "durationFormatted": "11:17",
+    "cast": [
+      "ヨースケ",
+      "りっくん",
+      "そらちゃん"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "NVIDIAチップ密輸問題・ファン議会証言",
+        "startSec": 40.58400000000001
+      },
+      {
+        "name": "米中貿易休戦延長 × ロシア・ウクライナ情勢",
+        "startSec": 157.63200000000003
+      },
+      {
+        "name": "カスタムGPTs終了・Claude移行ガイド（本日速報）",
+        "startSec": 251.856
+      },
+      {
+        "name": "Macオフライン音声入力「NeedleVox」",
+        "startSec": 355.5840000000002
+      },
+      {
+        "name": "ノーベル平和賞授賞式 × フランス大統領選前夜・ルペン判決",
+        "startSec": 445.4160000000004
+      },
+      {
+        "name": "エンタメまとめ",
+        "startSec": 541.8720000000005
+      },
+      {
+        "name": "クロージング",
+        "startSec": 621.0720000000006
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261211_daily.mp3",
+    "scriptFile": "20261211_daily.md",
+    "publishedAt": "2026-12-10T20:55:56.789Z"
+  },
+  {
     "id": "20261210_daily",
     "title": "スタラジ 2026年12月10日 配信分",
     "date": "2026-12-10",
@@ -4446,113 +4497,5 @@
     "audioFile": "20260913_weekly.mp3",
     "scriptFile": "20260913_weekly.md",
     "publishedAt": "2026-09-12T17:17:36.595Z"
-  },
-  {
-    "id": "20260911_daily",
-    "title": "スタラジ 2026年9月11日 配信分",
-    "date": "2026-09-11",
-    "broadcastMode": "daily",
-    "durationSec": 820.6800000000012,
-    "durationFormatted": "13:40",
-    "cast": [
-      "ヨースケ",
-      "そらちゃん",
-      "レイジ"
-    ],
-    "segments": [
-      {
-        "name": "オープニング",
-        "startSec": 0
-      },
-      {
-        "name": "折りたたみiPhone「Duo」ついに登場",
-        "startSec": 55.152
-      },
-      {
-        "name": "AI景気の分岐点、Oracleの快進撃とAdobeの失速",
-        "startSec": 212.25599999999997
-      },
-      {
-        "name": "紀子さま60歳、皇位継承の議論はどこへ",
-        "startSec": 346.0080000000002
-      },
-      {
-        "name": "高市政権のいまと「寝ない首相」問題",
-        "startSec": 448.00800000000044
-      },
-      {
-        "name": "リュウグウは太陽系初期の残骸、そして地球の8月は史上最高",
-        "startSec": 545.0400000000005
-      },
-      {
-        "name": "大森元貴が水原弘役、そしてPeacockの新作ドラマ",
-        "startSec": 676.7040000000007
-      },
-      {
-        "name": "クロージング",
-        "startSec": 787.5600000000011
-      }
-    ],
-    "sources": [
-      {
-        "source": "Bloomberg L.P.",
-        "title": "iPhone Duo Hands-On: Apple's First Foldable Phone Makes Strong First Impression"
-      },
-      {
-        "source": "The New York Times",
-        "title": "Why is Apple's New Foldable iPhone Duo $1,999?"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Duo Will Make Up 10% of All iPhone Sales, Munster Says"
-      },
-      {
-        "source": "Financial Times",
-        "title": "Apple's big goal after foldable iPhone"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Oracle Posts Cloud Sales That Top Estimates on Surging AI Demand"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Adobe Forecast Misses Estimates, Renewing Fears About AI Impact"
-      },
-      {
-        "source": "NHK",
-        "title": "紀子さま 60歳の誕生日"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "紀子さまが60歳の誕生日　典範改正「子どもたちの幸せ願う」"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "読む政治:高市首相は参院自民に不満?　「権限外」の実力者人事が焦点に"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "「日本の国力高めるには…」　寝てない首相に睡眠の研究者が提言"
-      },
-      {
-        "source": "NHK",
-        "title": "小惑星リュウグウは太陽系初期の天体の残骸 北海道大学など"
-      },
-      {
-        "source": "NHK",
-        "title": "8月の世界の平均気温が過去最高に EU気象情報機関発表"
-      },
-      {
-        "source": "ナタリー",
-        "title": "ミセス大森元貴「SUKIYAKI」で昭和の大スター・水原弘に、劇中で「黒い花びら」を歌唱"
-      },
-      {
-        "source": "Variety",
-        "title": "Peacock Orders 'Before I Let Go' Based on Kennedy Ryan Novel From Malcolm D. Lee, Attica Locke, Tembi Locke"
-      }
-    ],
-    "audioFile": "20260911_daily.mp3",
-    "scriptFile": "20260911_daily.md",
-    "publishedAt": "2026-09-10T20:51:44.236Z"
   }
 ]
