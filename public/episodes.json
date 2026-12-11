@@ -1,5 +1,43 @@
 [
   {
+    "id": "20261212_weekly",
+    "title": "スタラジ 2026年12月12日（土）増刊号",
+    "date": "2026-12-12",
+    "broadcastMode": "weekly",
+    "durationSec": 684.0720000000003,
+    "durationFormatted": "11:24",
+    "cast": [
+      "みのりん",
+      "もえちゃん"
+    ],
+    "segments": [
+      {
+        "name": "Part 1: オープニング + ショート雑談",
+        "startSec": 0
+      },
+      {
+        "name": "Part 2: マーケット・トレンド — 今週の株・為替・金利・商品",
+        "startSec": 52.583999999999996
+      },
+      {
+        "name": "Part 3: 土曜ニュースダイジェスト",
+        "startSec": 230.63999999999996
+      },
+      {
+        "name": "Part 4: ウィークリーサマリー + 来週の展望 — 今週の世界を俯瞰する",
+        "startSec": 330.36
+      },
+      {
+        "name": "Part 5: クロージング",
+        "startSec": 647.1840000000003
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261212_weekly.mp3",
+    "scriptFile": "20261212_weekly.md",
+    "publishedAt": "2026-12-11T20:58:35.785Z"
+  },
+  {
     "id": "20261211_daily",
     "title": "スタラジ 2026年12月11日 配信分",
     "date": "2026-12-11",
