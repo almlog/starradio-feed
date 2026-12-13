@@ -1,5 +1,56 @@
 [
   {
+    "id": "20261214_daily",
+    "title": "スタラジ 2026年12月14日 配信分",
+    "date": "2026-12-14",
+    "broadcastMode": "daily",
+    "durationSec": 815.8800000000008,
+    "durationFormatted": "13:35",
+    "cast": [
+      "みのりん",
+      "そらちゃん",
+      "りっくん"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "G20マイアミと国内政治",
+        "startSec": 50.088
+      },
+      {
+        "name": "Apple 2027大胆ロードマップ",
+        "startSec": 186.576
+      },
+      {
+        "name": "サムスンとAI半導体の地殻変動",
+        "startSec": 296.448
+      },
+      {
+        "name": "GeminiにPC画面テストを任せてみた",
+        "startSec": 424.70400000000024
+      },
+      {
+        "name": "マウスジェスチャーで作業効率化",
+        "startSec": 551.0160000000004
+      },
+      {
+        "name": "エンタメ速報",
+        "startSec": 656.3760000000005
+      },
+      {
+        "name": "クロージング",
+        "startSec": 768.3600000000007
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261214_daily.mp3",
+    "scriptFile": "20261214_daily.md",
+    "publishedAt": "2026-12-13T20:54:40.644Z"
+  },
+  {
     "id": "20261212_weekly",
     "title": "スタラジ 2026年12月12日（土）増刊号",
     "date": "2026-12-12",
@@ -4296,244 +4347,5 @@
     "audioFile": "20260915_daily.mp3",
     "scriptFile": "20260915_daily.md",
     "publishedAt": "2026-09-14T20:48:46.774Z"
-  },
-  {
-    "id": "20260914_daily",
-    "title": "スタラジ 2026年9月14日 配信分",
-    "date": "2026-09-14",
-    "broadcastMode": "daily",
-    "durationSec": 846.9600000000006,
-    "durationFormatted": "14:06",
-    "cast": [
-      "みのりん",
-      "りっくん",
-      "ホムラ"
-    ],
-    "segments": [
-      {
-        "name": "オープニング",
-        "startSec": 0
-      },
-      {
-        "name": "AI開発ブレーキ論争が政治マター化",
-        "startSec": 33.071999999999996
-      },
-      {
-        "name": "Anthropic、上場先はNasdaqへ",
-        "startSec": 201.576
-      },
-      {
-        "name": "沖縄知事選、12年ぶり保守系奪還",
-        "startSec": 318.16800000000006
-      },
-      {
-        "name": "バレー男子、ロス五輪切符を掴む",
-        "startSec": 468.7200000000003
-      },
-      {
-        "name": "織田裕二、14年ぶりに青島俊作へ",
-        "startSec": 612.3840000000006
-      },
-      {
-        "name": "エミー賞2026、司会は異例のNBA選手コラボ",
-        "startSec": 726.4080000000006
-      },
-      {
-        "name": "クロージング",
-        "startSec": 825.2640000000006
-      }
-    ],
-    "sources": [
-      {
-        "source": "The Guardian",
-        "title": "Obama reportedly urges Democrats to prioritize safety plan for AI"
-      },
-      {
-        "source": "Financial Times",
-        "title": "Donald Trump rejects calls from tech bosses for an AI slowdown"
-      },
-      {
-        "source": "The Guardian",
-        "title": "OpenAI boss and Elon Musk back calls to put brakes on 'reckless' AI development"
-      },
-      {
-        "source": "BBC",
-        "title": "AI staff 'genuinely frightened' for humanity's future, ex-Anthropic researcher tells BBC"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Anthropic Said to Choose Nasdaq for Much-Anticipated IPO"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "沖縄知事選2026:保守系12年ぶり県政奪還、国の安保政策に追い風　古謝氏初当選"
-      },
-      {
-        "source": "時事通信社",
-        "title": "沖縄知事、古謝氏が当選　辺野古容認、１２年ぶり自民奪還"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "「基地問題スパスパッと進む」　落選確実の玉城氏、今後どうする"
-      },
-      {
-        "source": "NHK",
-        "title": "維新 中司幹事長の入閣調整 今週にも自民党役員人事 内閣改造"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "100%ユウキ:最後の得点を決めた石川祐希「持ってきてくれと言っていました」"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "バレー推し:深津英臣、マッチポイントは「祐希の表情を見て」ロス切符獲得"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "バレー推し:チーム救った堅守、山本智大「拾った瞬間、ユウキ行けと叫んだ」"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "バレー推し:小川智大、決勝で出番なく「自分かなと思っていたんですけど…」"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "バレー推し:大塚達宣は途中出場でロス切符に貢献「優勝は本当に特別な経験」"
-      },
-      {
-        "source": "シネマトゥデイ",
-        "title": "『踊る大捜査線』織田裕二、14年ぶり青島俊作に和久さん重なる　ワンカットだけ同じ表情「和久さん、ありがとう」"
-      },
-      {
-        "source": "Variety",
-        "title": "New York Knicks Player Jalen Brunson — Emmys Host Mariska Hargitay's Buddy — Expected to Open Show (EXCLUSIVE)"
-      },
-      {
-        "source": "Variety",
-        "title": "'One Battle After Another,' 'Frankenstein' and 'Avatar: Fire And Ash' Among the Winners at MacGuffin Awards"
-      },
-      {
-        "source": "Variety",
-        "title": "Emmys Party Pics 2026: Mariska Hargitay, Sheryl Lee Ralph, Riz Ahmed, Katherine LaNasa and More"
-      }
-    ],
-    "audioFile": "20260914_daily.mp3",
-    "scriptFile": "20260914_daily.md",
-    "publishedAt": "2026-09-13T20:55:28.233Z"
-  },
-  {
-    "id": "20260913_weekly",
-    "title": "スタラジ 増刊号 2026年9月13日（日）",
-    "date": "2026-09-13",
-    "broadcastMode": "weekly",
-    "durationSec": 885.2640000000009,
-    "durationFormatted": "14:45",
-    "cast": [
-      "もえちゃん",
-      "レイナ姐さん"
-    ],
-    "segments": [
-      {
-        "name": "Part 1: オープニング + プライベートトーク",
-        "startSec": 0
-      },
-      {
-        "name": "Part 2: 土曜（なった日曜）ニュースダイジェスト",
-        "startSec": 143.88000000000002
-      },
-      {
-        "name": "Part 3: 特集・前編「今、エンジニアは実際に何をしているのか」",
-        "startSec": 251.01599999999996
-      },
-      {
-        "name": "Part 4: 特集・後編「未来のエンジニアは何をしているか。自分たちは今どう振る舞うか」",
-        "startSec": 585.0720000000005
-      },
-      {
-        "name": "Part 5: クロージング",
-        "startSec": 860.256000000001
-      }
-    ],
-    "sources": [
-      {
-        "source": "The Hollywood Reporter",
-        "title": "'Practical Magic 2' Leads Box Office as 'Spider-Man' Eyes All-Time Domestic Record"
-      },
-      {
-        "source": "Rolling Stone",
-        "title": "'The Family Stone' Sequel in the Works With Most of Original Cast Returning"
-      },
-      {
-        "source": "BARKS",
-        "title": "木村柾哉、INIの5周年とリーダーとしての矜持を語る"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Larry Ellison Scraps Plan to Sell Up to 50 Million Oracle Shares"
-      },
-      {
-        "source": "BBC",
-        "title": "Anthropic boss Dario Amodei calls for AI development to slow down"
-      },
-      {
-        "source": "アイティメディア",
-        "title": "ルールを作る「管理職」ほどシャドーAI　「AI白書2026」調査が映す\"ガイドライン\"の限界"
-      },
-      {
-        "source": "Zenn",
-        "title": "「これを仕事にできないかなぁ」——Claude Codeに1セッション相談したら、妄想ではなく「検証可能な設計問題」になっていた"
-      },
-      {
-        "source": "Zenn",
-        "title": "「あ、これ前も言ったな」から始める Claude Code の育て方"
-      },
-      {
-        "source": "Zenn",
-        "title": "AGENTS.md に書くべきは「リポジトリを読んでも分からないこと」だけ"
-      },
-      {
-        "source": "Zenn",
-        "title": "あなたのClaude Codeは直列ですか？うちは並列です。"
-      },
-      {
-        "source": "Zenn",
-        "title": "ツール呼び出しの55.5%はサブエージェントが出していた。画面に見えているのは半分以下だった"
-      },
-      {
-        "source": "GIGAZINE",
-        "title": "SpotifyのエンジニアがClaude Codeのトークン消費を約90％削減した方法とは?"
-      },
-      {
-        "source": "Zenn",
-        "title": "Claude Code の請求の8割は「居座り続けた出力」だった"
-      },
-      {
-        "source": "アイティメディア",
-        "title": "「それ、うまくいかないよ」――\"ベテランの壁\"だった開発者の態度を一変させた、新人の工夫が参考になる"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "China's AI Industry Pivots to Agents From Models, Report Says"
-      },
-      {
-        "source": "Zenn",
-        "title": "なぜエージェントハーネスで開発パイプラインを作っているのか"
-      },
-      {
-        "source": "Zenn",
-        "title": "Claude Code の memory と skill を分けて設計した——事実と手順の置き場所"
-      },
-      {
-        "source": "日経xTECH",
-        "title": "AIエージェント同士が縄張り争い　矛盾した指示によるリスク判明"
-      },
-      {
-        "source": "IEEE Spectrum",
-        "title": "An Engineer's Guide to Surviving a Layoff"
-      }
-    ],
-    "audioFile": "20260913_weekly.mp3",
-    "scriptFile": "20260913_weekly.md",
-    "publishedAt": "2026-09-12T17:17:36.595Z"
   }
 ]
