@@ -1,5 +1,56 @@
 [
   {
+    "id": "20261215_daily",
+    "title": "スタラジ 2026年12月15日 配信分",
+    "date": "2026-12-15",
+    "broadcastMode": "daily",
+    "durationSec": 897.3360000000005,
+    "durationFormatted": "14:57",
+    "cast": [
+      "もえちゃん",
+      "そらちゃん",
+      "レイナ姐さん"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "AKIRA国際捜査：ランサム犯罪インフラを崩す",
+        "startSec": 46.176
+      },
+      {
+        "name": "消費税1%減税と現場の実態",
+        "startSec": 177.40800000000002
+      },
+      {
+        "name": "MetaにWhatsApp開放命令――英国のAI規制",
+        "startSec": 319.84800000000007
+      },
+      {
+        "name": "24GB GPUでQwen4の1Mコンテキストを回す",
+        "startSec": 455.11200000000025
+      },
+      {
+        "name": "AIコードレビューアー比較：Qodo対CodeRabbit、実PR50件の結果",
+        "startSec": 590.0880000000003
+      },
+      {
+        "name": "エンタメ：BABYMETAL×フォートナイト、ミリオンデビュー、アニメ化速報",
+        "startSec": 742.3920000000005
+      },
+      {
+        "name": "クロージング",
+        "startSec": 823.6080000000004
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261215_daily.mp3",
+    "scriptFile": "20261215_daily.md",
+    "publishedAt": "2026-12-14T20:52:27.702Z"
+  },
+  {
     "id": "20261214_daily",
     "title": "スタラジ 2026年12月14日 配信分",
     "date": "2026-12-14",
@@ -4259,93 +4310,5 @@
     "audioFile": "20260916_daily.mp3",
     "scriptFile": "20260916_daily.md",
     "publishedAt": "2026-09-15T20:51:00.948Z"
-  },
-  {
-    "id": "20260915_daily",
-    "title": "スタラジ 2026年9月15日 配信分",
-    "date": "2026-09-15",
-    "broadcastMode": "daily",
-    "durationSec": 637.2960000000007,
-    "durationFormatted": "10:37",
-    "cast": [
-      "もえちゃん",
-      "りっくん",
-      "レイジ"
-    ],
-    "segments": [
-      {
-        "name": "オープニング",
-        "startSec": 0
-      },
-      {
-        "name": "高市内閣改造と自民党役員人事",
-        "startSec": 37.416000000000004
-      },
-      {
-        "name": "消費税減税と景気実感の乖離",
-        "startSec": 125.83200000000004
-      },
-      {
-        "name": "米長期金利5％突破の衝撃",
-        "startSec": 227.20799999999994
-      },
-      {
-        "name": "JR北海道の赤字8区間問題",
-        "startSec": 321.5280000000001
-      },
-      {
-        "name": "iPhone 18 Pro の2ナノ半導体",
-        "startSec": 422.76000000000033
-      },
-      {
-        "name": "香取慎吾のマクドナルドCMとMock the Weekの復活",
-        "startSec": 514.5120000000005
-      },
-      {
-        "name": "クロージング",
-        "startSec": 614.1840000000007
-      }
-    ],
-    "sources": [
-      {
-        "source": "NHK",
-        "title": "自民党役員人事 内閣改造 政策推進でポスト詰めの調整"
-      },
-      {
-        "source": "時事通信社",
-        "title": "維新・中司幹事長が入閣へ　自民国対委員長に村井氏―高市首相、１６日役員人事"
-      },
-      {
-        "source": "NHK",
-        "title": "政府 消費税減税の大綱 閣議決定へ 臨時国会で法案成立目指す"
-      },
-      {
-        "source": "NHK",
-        "title": "景気よくなっている実感「ある」15％「ない」78％ NHK世論調査"
-      },
-      {
-        "source": "時事通信社",
-        "title": "米長期金利、５％突破　３年ぶり、インフレ懸念で"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "JR北の赤字8区間「維持したいが負担困難」8割　毎日新聞調査"
-      },
-      {
-        "source": "日経xTECH",
-        "title": "「iPhone 18 Pro」の2ナノ半導体、パッケージに新構造　AI処理性能を強化"
-      },
-      {
-        "source": "ナタリー",
-        "title": "香取慎吾が大好きなマクドナルドCMに初出演、実は月見バーガーと同期"
-      },
-      {
-        "source": "Variety",
-        "title": "How British Comedy Show ‘Mock the Week’ Found New Life on TLC After BBC Cancellation"
-      }
-    ],
-    "audioFile": "20260915_daily.mp3",
-    "scriptFile": "20260915_daily.md",
-    "publishedAt": "2026-09-14T20:48:46.774Z"
   }
 ]
