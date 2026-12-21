@@ -1,5 +1,60 @@
 [
   {
+    "id": "20261222_daily",
+    "title": "スタラジ 2026年12月22日 配信分",
+    "date": "2026-12-22",
+    "broadcastMode": "daily",
+    "durationSec": 799.3680000000007,
+    "durationFormatted": "13:19",
+    "cast": [
+      "もえちゃん",
+      "みのりん",
+      "りっくん"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "2027年度予算案 150兆円超・内廷費増額",
+        "startSec": 43.32
+      },
+      {
+        "name": "外国代理人届け出制度",
+        "startSec": 149.37600000000003
+      },
+      {
+        "name": "Anthropic 新モデル発表",
+        "startSec": 235.392
+      },
+      {
+        "name": "Amazon×X-Energy 核12基でAI電力",
+        "startSec": 329.9040000000001
+      },
+      {
+        "name": "現場の実践：Google CSE終了とAI開発者の変化",
+        "startSec": 447.6720000000003
+      },
+      {
+        "name": "OpenAI AIが作った仮想世界",
+        "startSec": 593.6160000000006
+      },
+      {
+        "name": "エンタメ",
+        "startSec": 684.4560000000007
+      },
+      {
+        "name": "クロージング",
+        "startSec": 772.2720000000007
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261222_daily.mp3",
+    "scriptFile": "20261222_daily.md",
+    "publishedAt": "2026-12-21T20:59:49.093Z"
+  },
+  {
     "id": "20261221_daily",
     "title": "スタラジ 2026年12月21日 配信分",
     "date": "2026-12-21",
