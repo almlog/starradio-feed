@@ -1,5 +1,60 @@
 [
   {
+    "id": "20261223_daily",
+    "title": "スタラジ 2026年12月23日 配信分",
+    "date": "2026-12-23",
+    "broadcastMode": "daily",
+    "durationSec": 693.6240000000008,
+    "durationFormatted": "11:33",
+    "cast": [
+      "レイナ姐さん",
+      "りっくん",
+      "ひなちゃん"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "AIチップ規制、日本にも波及",
+        "startSec": 59.304
+      },
+      {
+        "name": "スパイとAI：情報機関が企業に接触",
+        "startSec": 151.368
+      },
+      {
+        "name": "生活扶助基準、11.1%引き上げへ",
+        "startSec": 231.31199999999993
+      },
+      {
+        "name": "平日通勤、コロナ禍前水準に回帰",
+        "startSec": 315.4800000000001
+      },
+      {
+        "name": "SpaceX Starship、史上初の完全回収",
+        "startSec": 392.18400000000025
+      },
+      {
+        "name": "LLM実践テクニック：Playwright検証とローカルLLM設定",
+        "startSec": 473.78400000000045
+      },
+      {
+        "name": "エンタメ",
+        "startSec": 588.8880000000007
+      },
+      {
+        "name": "クロージング",
+        "startSec": 653.1120000000008
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261223_daily.mp3",
+    "scriptFile": "20261223_daily.md",
+    "publishedAt": "2026-12-22T20:50:32.488Z"
+  },
+  {
     "id": "20261222_daily",
     "title": "スタラジ 2026年12月22日 配信分",
     "date": "2026-12-22",
