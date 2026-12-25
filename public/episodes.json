@@ -1,5 +1,43 @@
 [
   {
+    "id": "20261226_weekly",
+    "title": "スタラジ 土曜増刊号 2026年12月26日",
+    "date": "2026-12-26",
+    "broadcastMode": "weekly",
+    "durationSec": 882.3120000000014,
+    "durationFormatted": "14:42",
+    "cast": [
+      "ホリケイ",
+      "レイナ姐さん"
+    ],
+    "segments": [
+      {
+        "name": "Part 1: オープニング + ショート雑談",
+        "startSec": 0
+      },
+      {
+        "name": "Part 2: マーケット・トレンド — 今週の株・為替・金利・商品",
+        "startSec": 53.448
+      },
+      {
+        "name": "Part 3: 土曜ニュースダイジェスト",
+        "startSec": 260.256
+      },
+      {
+        "name": "Part 4: ウィークリーサマリー + 来週の展望",
+        "startSec": 415.17600000000033
+      },
+      {
+        "name": "Part 5: クロージング",
+        "startSec": 856.1040000000012
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261226_weekly.mp3",
+    "scriptFile": "20261226_weekly.md",
+    "publishedAt": "2026-12-25T20:54:51.382Z"
+  },
+  {
     "id": "20261225_daily",
     "title": "スタラジ 2026年12月25日 配信分",
     "date": "2026-12-25",
