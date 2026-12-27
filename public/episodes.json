@@ -1,5 +1,56 @@
 [
   {
+    "id": "20261228_daily",
+    "title": "スタラジ 2026年12月28日 配信分",
+    "date": "2026-12-28",
+    "broadcastMode": "daily",
+    "durationSec": 828.0000000000007,
+    "durationFormatted": "13:48",
+    "cast": [
+      "みのりん",
+      "ホムラ",
+      "そらちゃん"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "宮崎知事選：東国原氏16年ぶりの復帰",
+        "startSec": 34.992
+      },
+      {
+        "name": "国内政治：関文科相と不同意性交罪見直し",
+        "startSec": 163.008
+      },
+      {
+        "name": "ロシアのGPSスプーフィング：英国航空2000便を標的",
+        "startSec": 312.8160000000001
+      },
+      {
+        "name": "EUのAIレース宣言とAI債務保険コスト急騰",
+        "startSec": 444.00000000000034
+      },
+      {
+        "name": "AIを自分でホストする：WhatsApp→MCP実践とAnythingLLM設定",
+        "startSec": 570.6240000000005
+      },
+      {
+        "name": "エンタメ年末ハイライト",
+        "startSec": 702.0240000000006
+      },
+      {
+        "name": "クロージング",
+        "startSec": 789.0720000000006
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261228_daily.mp3",
+    "scriptFile": "20261228_daily.md",
+    "publishedAt": "2026-12-27T20:52:46.368Z"
+  },
+  {
     "id": "20261226_weekly",
     "title": "スタラジ 土曜増刊号 2026年12月26日",
     "date": "2026-12-26",
@@ -4083,129 +4134,5 @@
     "audioFile": "20260929_daily.mp3",
     "scriptFile": "20260929_daily.md",
     "publishedAt": "2026-09-28T20:50:03.422Z"
-  },
-  {
-    "id": "20260928_daily",
-    "title": "スタラジ 2026年9月28日 配信分",
-    "date": "2026-09-28",
-    "broadcastMode": "daily",
-    "durationSec": 765.7200000000007,
-    "durationFormatted": "12:45",
-    "cast": [
-      "みのりん",
-      "りっくん",
-      "そらちゃん"
-    ],
-    "segments": [
-      {
-        "name": "オープニング",
-        "startSec": 0
-      },
-      {
-        "name": "AIをめぐる政治の綱引き",
-        "startSec": 56.784
-      },
-      {
-        "name": "日本企業の\"共生型\"AI受容",
-        "startSec": 240.7439999999999
-      },
-      {
-        "name": "台風26号と内閣支持率",
-        "startSec": 392.49600000000004
-      },
-      {
-        "name": "井上拓真、那須川天心に判定勝ち",
-        "startSec": 525.0000000000003
-      },
-      {
-        "name": "エンタメ ミセスとMCU続編準備",
-        "startSec": 618.6000000000006
-      },
-      {
-        "name": "クロージング",
-        "startSec": 733.2720000000005
-      }
-    ],
-    "sources": [
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Anthropic CEO Amodei to Meet Trump With AI Safety Concern Rising"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "AI Safety Concerns Put Congress on the Spot"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Bill Gates Says Trump Is Wrong to Hold Out Against AI Safeguards"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Australia Senate Requests OpenAI, Anthropic CEOs Face AI Inquiry"
-      },
-      {
-        "source": "Financial Times",
-        "title": "Corporate America embraces cheaper 'open' AI models"
-      },
-      {
-        "source": "The New York Times",
-        "title": "As A.I. Accelerates, Governments Are Increasingly Being Left Behind"
-      },
-      {
-        "source": "日経xTECH",
-        "title": "「AIは代理人ではなく共生・協働する存在」MUFG亀澤会長らが討論"
-      },
-      {
-        "source": "日経xTECH",
-        "title": "生成AIにExcelを操作させる、プロンプトを駆使してクレンジングを実現"
-      },
-      {
-        "source": "日経xTECH",
-        "title": "ギャルのほうがDX人材に向いている、富士通などJTCが採用した驚がくの施策"
-      },
-      {
-        "source": "NHK",
-        "title": "前線停滞 九州北部で記録的大雨も 台風26号 沖縄・奄美接近へ"
-      },
-      {
-        "source": "Yahoo!ニュース",
-        "title": "台風 非常に強い勢力で沖縄接近へ"
-      },
-      {
-        "source": "NHK",
-        "title": "\"見えない避難者\"約2000世帯 熊本地震2か月 八代市調査で判明"
-      },
-      {
-        "source": "NHK",
-        "title": "熊本地震2か月 避難生活が長期化 住まいの確保が課題に"
-      },
-      {
-        "source": "Yahoo!ニュース",
-        "title": "内閣支持率45%に上昇 毎日調査"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "井上拓真、再戦の那須川天心に判定勝ち　2度目の王座防衛"
-      },
-      {
-        "source": "時事通信社",
-        "title": "井上拓真、再び那須川天心退ける　松本流星が暫定王者―ボクシング"
-      },
-      {
-        "source": "ナタリー",
-        "title": "Mrs. GREEN APPLE「anan」で赤い糸に絡まり、新曲「瞞（まやか）し」への素直の思い語る"
-      },
-      {
-        "source": "ナタリー",
-        "title": "back numberの日産スタジアム公演がよみがえる、ライブ音源配信リリース"
-      },
-      {
-        "source": "IGN",
-        "title": "Avengers: Endgame Encore Collects $86 Million in Theaters as New Scenes Help MCU Fans Prep for Doomsday"
-      }
-    ],
-    "audioFile": "20260928_daily.mp3",
-    "scriptFile": "20260928_daily.md",
-    "publishedAt": "2026-09-27T20:49:16.618Z"
   }
 ]
