@@ -1,5 +1,60 @@
 [
   {
+    "id": "20261229_daily",
+    "title": "スタラジ 2026年12月29日 配信分",
+    "date": "2026-12-29",
+    "broadcastMode": "daily",
+    "durationSec": 784.488000000001,
+    "durationFormatted": "13:04",
+    "cast": [
+      "もえちゃん",
+      "そらちゃん",
+      "レイジ"
+    ],
+    "segments": [
+      {
+        "name": "オープニング",
+        "startSec": 0
+      },
+      {
+        "name": "米キューバ攻撃と国際秩序",
+        "startSec": 30.695999999999994
+      },
+      {
+        "name": "京都市バスの「市民価格」",
+        "startSec": 155.304
+      },
+      {
+        "name": "StrategyのBTC購入停止と市場の過熱",
+        "startSec": 261.64799999999997
+      },
+      {
+        "name": "ローカルLLM高速化の実践",
+        "startSec": 369.1200000000002
+      },
+      {
+        "name": "AIエージェントの承認競合問題",
+        "startSec": 501.0960000000004
+      },
+      {
+        "name": "AIと写真文化の変容",
+        "startSec": 604.3920000000006
+      },
+      {
+        "name": "エンタメ",
+        "startSec": 693.5520000000007
+      },
+      {
+        "name": "クロージング",
+        "startSec": 749.8080000000008
+      }
+    ],
+    "sources": [],
+    "audioFile": "20261229_daily.mp3",
+    "scriptFile": "20261229_daily.md",
+    "publishedAt": "2026-12-28T20:54:38.801Z"
+  },
+  {
     "id": "20261228_daily",
     "title": "スタラジ 2026年12月28日 配信分",
     "date": "2026-12-28",
@@ -4046,93 +4101,5 @@
     "audioFile": "20260930_daily.mp3",
     "scriptFile": "20260930_daily.md",
     "publishedAt": "2026-09-29T20:50:23.833Z"
-  },
-  {
-    "id": "20260929_daily",
-    "title": "スタラジ 2026年9月29日 配信分",
-    "date": "2026-09-29",
-    "broadcastMode": "daily",
-    "durationSec": 648.6480000000008,
-    "durationFormatted": "10:48",
-    "cast": [
-      "もえちゃん",
-      "りっくん",
-      "みのりん"
-    ],
-    "segments": [
-      {
-        "name": "オープニング",
-        "startSec": 0
-      },
-      {
-        "name": "半導体マネーの過熱（NVIDIA自社株買いとAMDのWorld Labs買収）",
-        "startSec": 45.432
-      },
-      {
-        "name": "さくらインターネットへの不正アクセス",
-        "startSec": 168.672
-      },
-      {
-        "name": "東大に女性初の学長",
-        "startSec": 268.3679999999999
-      },
-      {
-        "name": "首都圏マンション修繕の巨額談合",
-        "startSec": 358.96800000000013
-      },
-      {
-        "name": "SpaceX Starship、ついに軌道到達",
-        "startSec": 454.75200000000035
-      },
-      {
-        "name": "エンタメ：『LIAR GAME』第2期と『Tulsa King』シーズン4",
-        "startSec": 529.9200000000004
-      },
-      {
-        "name": "クロージング",
-        "startSec": 618.9360000000007
-      }
-    ],
-    "sources": [
-      {
-        "source": "The New York Times",
-        "title": "Nvidia Adds $150 Billion to Massive Stock Buyback, the Largest Ever"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "AMD to Buy Fei-Fei Li's World Labs AI Startup for $8.2 Billion"
-      },
-      {
-        "source": "The Guardian",
-        "title": "Nvidia unveils security platform to rein in AI agents and $150bn stock buyback"
-      },
-      {
-        "source": "日経xTECH",
-        "title": "さくらインターネットに不正アクセス、136万超の会員情報に影響"
-      },
-      {
-        "source": "時事通信社",
-        "title": "東大次期学長に藤垣裕子教授　女性初、来年４月から任期６年"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "計310億円のマンション修繕談合　「知る限り10～20年前から」"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Starship Reaches Orbit in Major SpaceX Milestone"
-      },
-      {
-        "source": "ナタリー",
-        "title": "「LIAR GAME」第2期制作決定！キャストがコメントでお祝い　第1期の一挙配信も"
-      },
-      {
-        "source": "The Hollywood Reporter",
-        "title": "'Tulsa King' Season 4 Trailer Released: \"Bad Things Are Going to Happen\""
-      }
-    ],
-    "audioFile": "20260929_daily.mp3",
-    "scriptFile": "20260929_daily.md",
-    "publishedAt": "2026-09-28T20:50:03.422Z"
   }
 ]
