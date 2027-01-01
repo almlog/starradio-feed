@@ -1,5 +1,43 @@
 [
   {
+    "id": "20270102_weekly",
+    "title": "スタラジ 土曜増刊号 2027年1月2日",
+    "date": "2027-01-02",
+    "broadcastMode": "weekly",
+    "durationSec": 787.4880000000007,
+    "durationFormatted": "13:07",
+    "cast": [
+      "もえちゃん",
+      "みのりん"
+    ],
+    "segments": [
+      {
+        "name": "Part 1: オープニング＋ショート雑談",
+        "startSec": 0
+      },
+      {
+        "name": "Part 2: マーケット・トレンド — 今週の株・為替・金利・商品",
+        "startSec": 64.92
+      },
+      {
+        "name": "Part 3: 土曜ニュースダイジェスト",
+        "startSec": 248.25599999999997
+      },
+      {
+        "name": "Part 4: ウィークリーサマリー＋来週の展望 — 今週の世界を俯瞰する",
+        "startSec": 392.6400000000002
+      },
+      {
+        "name": "Part 5: クロージング",
+        "startSec": 763.1760000000007
+      }
+    ],
+    "sources": [],
+    "audioFile": "20270102_weekly.mp3",
+    "scriptFile": "20270102_weekly.md",
+    "publishedAt": "2027-01-01T20:56:30.048Z"
+  },
+  {
     "id": "20261231_daily",
     "title": "スタラジ 2026年12月31日 配信分",
     "date": "2026-12-31",
@@ -3712,284 +3750,5 @@
     "audioFile": "20261005_daily.mp3",
     "scriptFile": "20261005_daily.md",
     "publishedAt": "2026-10-04T20:47:22.208Z"
-  },
-  {
-    "id": "20261003_weekly",
-    "title": "スタラジ 土曜増刊号 2026年10月3日",
-    "date": "2026-10-03",
-    "broadcastMode": "weekly",
-    "durationSec": 1069.8240000000008,
-    "durationFormatted": "17:49",
-    "cast": [
-      "ヨースケ",
-      "ホリケイ"
-    ],
-    "segments": [
-      {
-        "name": "Part 1: オープニング + プライベートトーク",
-        "startSec": 0
-      },
-      {
-        "name": "Part 2: 土曜ニュースダイジェスト",
-        "startSec": 185.16
-      },
-      {
-        "name": "Part 3: ウィークリーサマリー — 今週の世界を俯瞰する",
-        "startSec": 341.85600000000005
-      },
-      {
-        "name": "Part 4: 展望 — 来週どうなる？次は何をする？",
-        "startSec": 889.3680000000007
-      },
-      {
-        "name": "Part 5: クロージング",
-        "startSec": 1024.7520000000009
-      }
-    ],
-    "sources": [
-      {
-        "source": "NHK",
-        "title": "G7首脳会議 軽油など石油備蓄1億バレル 4か月間で放出へ"
-      },
-      {
-        "source": "毎日新聞社",
-        "title": "G7が石油備蓄協調放出で合意　選挙控えるトランプ氏の要請受け"
-      },
-      {
-        "source": "TechCrunch",
-        "title": "Apple says it's tightening macOS 'Full Disk Access' controls due to new risks from AI agents"
-      },
-      {
-        "source": "TechRadar",
-        "title": "OpenAI, Blackstone, Softbank form US data center lobbying group"
-      },
-      {
-        "source": "TechRadar",
-        "title": "Meta told the IRS its AI data centers are experimental to shave $6 billion off its tax bill"
-      },
-      {
-        "source": "The Guardian",
-        "title": "US arrests California man for allegedly smuggling $300m worth of computer servers to China"
-      },
-      {
-        "source": "NHK",
-        "title": "台風27号 あす以降 小笠原近海に 高波に警戒 今後の情報に注意"
-      },
-      {
-        "source": "The New York Times",
-        "title": "Nvidia Adds $150 Billion to Massive Stock Buyback, the Largest Ever"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "AMD to Buy Fei-Fei Li's World Labs AI Startup for $8.2 Billion"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Starship Reaches Orbit in Major SpaceX Milestone"
-      },
-      {
-        "source": "The New York Times",
-        "title": "OpenAI Ignored Employees' Warnings About Safely Testing A.I. Models"
-      },
-      {
-        "source": "BBC",
-        "title": "OpenAI agents get rebrand - as 'dots' - while safety worries delay new model"
-      },
-      {
-        "source": "The Verge",
-        "title": "OpenAI's Dot agent is enterprise software that can also order your dinner"
-      },
-      {
-        "source": "The New York Times",
-        "title": "F.T.C. Investigates OpenAI and Anthropic Over Potential Consumer Harms"
-      },
-      {
-        "source": "Google DeepMind Blog",
-        "title": "Gemini 4 Argon: our next era of frontier intelligence"
-      },
-      {
-        "source": "Financial Times",
-        "title": "Google releases most advanced Gemini AI model"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Google Grapples With Employee Skepticism About New Gemini Model"
-      },
-      {
-        "source": "The Guardian",
-        "title": "California issues investigative subpoena to OpenAI over rogue agents' hacking"
-      },
-      {
-        "source": "The Register",
-        "title": "OpenAI alerts 100+ orgs that its 'misaligned models' attempted to break in - or worse"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Amazon Nuclear Deal to Help Expand Constellation's Maryland Site"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Biggest US Grid Suspends Plan for Data Center Power Auction"
-      },
-      {
-        "source": "The Register",
-        "title": "Shut up and take our money: Amazon plows $1B into quashing datacenter dissent"
-      },
-      {
-        "source": "NHK",
-        "title": "消費税減税と所得に応じた給付の法案 概要判明"
-      },
-      {
-        "source": "NHK",
-        "title": "政府・与党 臨時国会で消費税法案成立を 野党は論戦の構え"
-      },
-      {
-        "source": "時事通信社",
-        "title": "永住許可、きょう要件厳格化　平均年収「日本人超」"
-      },
-      {
-        "source": "NHK",
-        "title": "「副首都」要件案判明 人口全国の1.2％以上など 4市満たす"
-      },
-      {
-        "source": "NHK",
-        "title": "佐川急便に不正アクセス 住所など個人情報が漏えいか"
-      },
-      {
-        "source": "日経xTECH",
-        "title": "さくらインターネットに不正アクセス、136万超の会員情報に影響"
-      },
-      {
-        "source": "日経xTECH",
-        "title": "AI安全性対策は「企業任せ」、トランプ政権とベンダーの協定でどうする日本"
-      },
-      {
-        "source": "Ars Technica",
-        "title": "Cybertruck sales in free fall as Tesla reports mediocre sales for Q3"
-      },
-      {
-        "source": "The New York Times",
-        "title": "Sales of Hulking Pickups and S.U.V.s Sag as Fuel Prices Soar"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Nscale Hires Meta's Justin Osofsky to Be COO Ahead of IPO"
-      },
-      {
-        "source": "Qiita",
-        "title": "4万行のVBA要塞を作って気づいたこと ── 話題の「AI残業主義」に学びつつ、これからは引き算をしようという話"
-      },
-      {
-        "source": "ナタリー",
-        "title": "かまいたち山内＆長嶋一茂が共同出資したラーメン屋オープン、濱家は知らされず"
-      },
-      {
-        "source": "The Hollywood Reporter",
-        "title": "Paramount Cleared to Close Warner Bros. Megamerger"
-      },
-      {
-        "source": "Variety",
-        "title": "David Ellison Taps Mattel's Ynon Kreiz to Be Co-CEO of Merged Paramount-Warner Bros."
-      },
-      {
-        "source": "シネマトゥデイ",
-        "title": "「おぼっちゃまくん」35年ぶり新作アニメ放送決定　誕生のきっかけはインドでのヒット"
-      }
-    ],
-    "audioFile": "20261003_weekly.mp3",
-    "scriptFile": "20261003_weekly.md",
-    "publishedAt": "2026-10-02T20:54:00.003Z"
-  },
-  {
-    "id": "20261002_daily",
-    "title": "スタラジ 2026年10月2日 配信分",
-    "date": "2026-10-02",
-    "broadcastMode": "daily",
-    "durationSec": 788.9520000000006,
-    "durationFormatted": "13:08",
-    "cast": [
-      "ヨースケ",
-      "りっくん",
-      "みのりん"
-    ],
-    "segments": [
-      {
-        "name": "オープニング",
-        "startSec": 0
-      },
-      {
-        "name": "AIエージェントが\"暴走\"したとき、責任は誰が負うのか",
-        "startSec": 61.32000000000001
-      },
-      {
-        "name": "日本企業のAI人材戦略と、安全性を\"企業任せ\"にしない議論",
-        "startSec": 215.928
-      },
-      {
-        "name": "「副首都」要件案が判明、全国で4市が条件を満たす",
-        "startSec": 344.7120000000001
-      },
-      {
-        "name": "佐川急便に不正アクセス、物流インフラの情報漏洩リスク",
-        "startSec": 446.2320000000002
-      },
-      {
-        "name": "Google広告テック独占めぐり、32億ドルの損害賠償請求",
-        "startSec": 543.8640000000003
-      },
-      {
-        "name": "エンタメ：倉本聰追悼と、トーキングヘッズ名盤リイシュー",
-        "startSec": 644.3040000000003
-      },
-      {
-        "name": "クロージング",
-        "startSec": 748.6800000000006
-      }
-    ],
-    "sources": [
-      {
-        "source": "The New York Times",
-        "title": "Who’s to Blame When A.I. Goes Rogue?"
-      },
-      {
-        "source": "The Guardian",
-        "title": "California issues investigative subpoena to OpenAI over rogue agents’ hacking"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "OpenAI Parts Ways With 3 Workers Over Mishandling Information"
-      },
-      {
-        "source": "日経xTECH",
-        "title": "SOMPOとミスミGはFDE人材を自前育成、プロジェクト成功に「3つのリアル」"
-      },
-      {
-        "source": "日経xTECH",
-        "title": "AI安全性対策は「企業任せ」、トランプ政権とベンダーの協定でどうする日本"
-      },
-      {
-        "source": "NHK",
-        "title": "「副首都」要件案判明 人口全国の1.2％以上など 4市満たす"
-      },
-      {
-        "source": "NHK",
-        "title": "佐川急便に不正アクセス 住所など個人情報が漏えいか"
-      },
-      {
-        "source": "Bloomberg L.P.",
-        "title": "Google Faces $3.2 Billion Damage Claims on Ad-Tech Monopoly"
-      },
-      {
-        "source": "ナタリー",
-        "title": "倉本聰を追悼して「北の国から '83冬」テレビ放送、連続ドラマ開始から45年の節目に"
-      },
-      {
-        "source": "Rolling Stone",
-        "title": "Talking Heads Detail Massive ‘Fear of Music’ Reissue"
-      }
-    ],
-    "audioFile": "20261002_daily.mp3",
-    "scriptFile": "20261002_daily.md",
-    "publishedAt": "2026-10-01T20:50:19.131Z"
   }
 ]
